@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
 
-DATABASE_URL="postgresql+psycopg2://student_database_w6kn_user:qQrVbrl4aQASRSA3JILrQLQfx5MRb7wQ@dpg-dcq9mhjl550s73b2nvk0-a.oregon-postgres.render.com/student_database_w6kn"
+DATABASE_URL="postgresql+psycopg2://my_student_user:osNgzdCUEGEvezNrL1RI5pPlCjUgWqLj@dpg-dcqc0jl9el5s738iio8g-a.oregon-postgres.render.com/my_student"
 
 engine=create_engine(DATABASE_URL)
 
